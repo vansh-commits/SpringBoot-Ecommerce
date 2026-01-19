@@ -1,0 +1,50 @@
+package com.example.eCommerceBackend.DTO;
+
+/**
+ * DTO used by POST /api/cart/add
+ *
+ * {
+ *   "userId": "user123",
+ *   "productId": "prod123",
+ *   "quantity": 2
+ * }
+ */
+public class AddToCartRequest {
+
+    private String userId;
+    private String productId;
+    private Integer quantity;
+
+    public AddToCartRequest() {
+    }
+
+    public AddToCartRequest(String userId, String productId, Integer quantity) {
+        this.userId = userId;
+        this.productId = productId;
+        this.quantity = quantity;
+    }
+
+    public String getUserId() {
+        return userId;
+    }
+
+    public void setUserId(String userId) {
+        this.userId = userId;
+    }
+
+    public String getProductId() {
+        return productId;
+    }
+
+    public void setProductId(String productId) {
+        this.productId = productId;
+    }
+
+    public Integer getQuantity() {
+        return quantity;
+    }
+
+    public void setQuantity(Integer quantity) {
+        this.quantity = quantity;
+    }
+}
